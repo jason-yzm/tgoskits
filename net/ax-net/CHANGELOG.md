@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- *(ax-net)* make `SO_RCVBUF` effective per UDP socket with a Linux-compatible
+  request-to-readback rule, byte-accounted receive queues, and preservation of
+  datagrams that were already queued when the capacity shrinks.
+
 ## [0.13.6](https://github.com/rcore-os/tgoskits/compare/ax-net-v0.13.5...ax-net-v0.13.6) - 2026-09-22
 
 ### Other

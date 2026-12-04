@@ -1074,6 +1074,11 @@ impl Service {
         self.dhcp_server_replies = dhcp_server_replies;
         let socket_state_changed =
             self.iface.poll(timestamp, &mut self.router, sockets) == PollResult::SocketStateChanged;
+        // Move datagrams smoltcp accepted into the per-socket byte-accounted
+        // queues before the executor can yield, so the user-visible receive
+        // capacity (SO_RCVBUF) replaces the fixed smoltcp staging buffer as the
+        // queueing limit.
+        crate::udp::pump_rx_queues(sockets);
         let dhcp_poll_next = self.poll_dhcp(timestamp);
 
         // Reap orphaned TCP sockets using the SocketSet already held by poll_until_idle().

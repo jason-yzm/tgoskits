@@ -17,8 +17,25 @@ pub const STANDARD_MTU: usize = 1500;
 
 pub const TCP_RX_BUF_LEN: usize = 256 * 1024;
 pub const TCP_TX_BUF_LEN: usize = 256 * 1024;
-pub const UDP_RX_BUF_LEN: usize = 64 * 1024;
+
+/// Default effective `SO_RCVBUF` of a fresh UDP socket. This is also the size
+/// of smoltcp's per-socket staging buffer, unchanged from the fixed capacity
+/// that was previously reported by `getsockopt(SO_RCVBUF)`.
+pub const UDP_RCVBUF_DEFAULT: usize = 64 * 1024;
+pub const UDP_RX_BUF_LEN: usize = UDP_RCVBUF_DEFAULT;
 pub const UDP_TX_BUF_LEN: usize = 64 * 1024;
+
+/// Linux `SOCK_MIN_RCVBUF` floor (`2048 + sizeof(struct sk_buff)`) on 64-bit
+/// targets. A `SO_RCVBUF` request whose doubled value is smaller than this is
+/// reported as this value, matching `sock_setsockopt`.
+pub const UDP_RCVBUF_MIN: usize = 2304;
+
+/// Largest `SO_RCVBUF` request accepted per socket, analogous to Linux
+/// `net.core.rmem_max`. Linux clamps the request (not the doubled readback)
+/// against this value; requests above it are silently reduced. The effective
+/// capacity therefore peaks at `2 * UDP_RCVBUF_MAX_REQUEST` payload bytes.
+pub const UDP_RCVBUF_MAX_REQUEST: usize = 1024 * 1024;
+
 pub const RAW_RX_BUF_LEN: usize = 64 * 1024;
 pub const RAW_TX_BUF_LEN: usize = 64 * 1024;
 pub const LISTEN_QUEUE_SIZE: usize = 512;
