@@ -1,0 +1,464 @@
+warning: `/home/zmyansjtu/.cargo/config` is deprecated in favor of `config.toml`
+  |
+  = help: if you need to support cargo 1.38 or earlier, you can symlink `config` to `config.toml`
+    Updating git repository `https://github.com/MF-B/smoltcp.git`
+    Updating `mirror` index
+ Downloading crates ...
+  Downloaded ident_case v1.0.1 (registry `mirror`)
+  Downloaded defmt-parser v1.0.0 (registry `mirror`)
+  Downloaded const-default v1.0.0 (registry `mirror`)
+  Downloaded mbarrier v0.1.3 (registry `mirror`)
+  Downloaded num-align v0.1.0 (registry `mirror`)
+  Downloaded futures-core v0.3.34 (registry `mirror`)
+  Downloaded cfg-if v1.0.5 (registry `mirror`)
+  Downloaded event-listener-strategy v0.5.4 (registry `mirror`)
+  Downloaded futures-io v0.3.34 (registry `mirror`)
+  Downloaded bit_field v0.10.3 (registry `mirror`)
+  Downloaded futures-task v0.3.34 (registry `mirror`)
+  Downloaded futures-sink v0.3.34 (registry `mirror`)
+  Downloaded volatile v0.4.6 (registry `mirror`)
+  Downloaded defmt v0.3.100 (registry `mirror`)
+  Downloaded bit v0.1.1 (registry `mirror`)
+  Downloaded heck v0.5.0 (registry `mirror`)
+  Downloaded darling_macro v0.23.0 (registry `mirror`)
+  Downloaded as-any v0.3.2 (registry `mirror`)
+  Downloaded managed v0.8.0 (registry `mirror`)
+  Downloaded rand_chacha v0.3.1 (registry `mirror`)
+  Downloaded ptr_meta_derive v0.3.2 (registry `mirror`)
+  Downloaded utf8-width v0.1.9 (registry `mirror`)
+  Downloaded unicode-xid v0.2.6 (registry `mirror`)
+  Downloaded scopeguard v1.2.0 (registry `mirror`)
+  Downloaded ptr_meta v0.3.2 (registry `mirror`)
+  Downloaded strum v0.27.2 (registry `mirror`)
+  Downloaded uguid v2.2.1 (registry `mirror`)
+  Downloaded x2apic v0.5.1 (registry `mirror`)
+  Downloaded ucs2 v0.3.3 (registry `mirror`)
+  Downloaded stable_deref_trait v1.2.1 (registry `mirror`)
+  Downloaded rustc_version v0.4.1 (registry `mirror`)
+  Downloaded unicode-ident v1.0.26 (registry `mirror`)
+  Downloaded zeroize v1.9.1 (registry `mirror`)
+  Downloaded strsim v0.11.1 (registry `mirror`)
+  Downloaded uefi-macros v0.19.0 (registry `mirror`)
+  Downloaded uefi-raw v0.14.0 (registry `mirror`)
+  Downloaded hash32 v0.3.1 (registry `mirror`)
+  Downloaded indoc v2.0.8 (registry `mirror`)
+  Downloaded async-trait v0.1.92 (registry `mirror`)
+  Downloaded fdt-parser v0.4.19 (registry `mirror`)
+  Downloaded byteorder v1.5.0 (registry `mirror`)
+  Downloaded foldhash v0.2.0 (registry `mirror`)
+  Downloaded convert_case v0.10.0 (registry `mirror`)
+  Downloaded paste v1.0.15 (registry `mirror`)
+  Downloaded async-channel v2.5.0 (registry `mirror`)
+  Downloaded concurrent-queue v2.5.0 (registry `mirror`)
+  Downloaded equivalent v1.0.2 (registry `mirror`)
+  Downloaded pci_types v0.10.1 (registry `mirror`)
+  Downloaded convert_case v0.8.0 (registry `mirror`)
+  Downloaded enum_dispatch v0.3.13 (registry `mirror`)
+  Downloaded defmt-macros v1.1.1 (registry `mirror`)
+  Downloaded lock_api v0.4.14 (registry `mirror`)
+  Downloaded unicode-segmentation v1.13.3 (registry `mirror`)
+  Downloaded x86_64 v0.15.5 (registry `mirror`)
+  Downloaded const_fn v0.4.12 (registry `mirror`)
+  Downloaded quote v1.0.47 (registry `mirror`)
+  Downloaded rand_core v0.6.4 (registry `mirror`)
+  Downloaded ppv-lite86 v0.2.21 (registry `mirror`)
+  Downloaded slab v0.4.12 (registry `mirror`)
+  Downloaded thiserror-impl v2.0.21 (registry `mirror`)
+  Downloaded ringbuf v0.4.8 (registry `mirror`)
+  Downloaded strum_macros v0.27.2 (registry `mirror`)
+  Downloaded thiserror v2.0.21 (registry `mirror`)
+  Downloaded uefi v0.37.0 (registry `mirror`)
+  Downloaded defmt v1.1.1 (registry `mirror`)
+  Downloaded bitflags v1.3.2 (registry `mirror`)
+  Downloaded fdt-edit v0.2.3 (registry `mirror`)
+  Downloaded futures-channel v0.3.34 (registry `mirror`)
+  Downloaded darling v0.23.0 (registry `mirror`)
+  Downloaded anyhow v1.0.104 (registry `mirror`)
+  Downloaded zerocopy v0.8.62 (registry `mirror`)
+  Downloaded byte-unit v5.2.6 (registry `mirror`)
+  Downloaded fdt-raw v0.3.0 (registry `mirror`)
+  Downloaded once_cell v1.21.4 (registry `mirror`)
+  Downloaded pin-project-lite v0.2.17 (registry `mirror`)
+  Downloaded rustversion v1.0.23 (registry `mirror`)
+  Downloaded tock-registers v0.10.1 (registry `mirror`)
+  Downloaded semver v1.0.28 (registry `mirror`)
+  Downloaded futures v0.3.34 (registry `mirror`)
+  Downloaded bitflags v2.13.2 (registry `mirror`)
+  Downloaded arrayvec v0.7.8 (registry `mirror`)
+  Downloaded autocfg v1.5.1 (registry `mirror`)
+  Downloaded num-traits v0.2.19 (registry `mirror`)
+  Downloaded allocator-api2 v0.2.21 (registry `mirror`)
+  Downloaded log v0.4.34 (registry `mirror`)
+  Downloaded const-str v1.1.0 (registry `mirror`)
+  Downloaded crossbeam-utils v0.8.23 (registry `mirror`)
+  Downloaded portable-atomic-util v0.2.8 (registry `mirror`)
+  Downloaded proc-macro2 v1.0.107 (registry `mirror`)
+  Downloaded serde_derive v1.0.229 (registry `mirror`)
+  Downloaded spinning_top v0.3.0 (registry `mirror`)
+  Downloaded rlsf v0.2.3 (registry `mirror`)
+  Downloaded serde_core v1.0.229 (registry `mirror`)
+  Downloaded event-listener v5.4.2 (registry `mirror`)
+  Downloaded darling_core v0.23.0 (registry `mirror`)
+  Downloaded prettyplease v0.3.0 (registry `mirror`)
+  Downloaded derive_more v2.1.1 (registry `mirror`)
+  Downloaded acpi v6.1.1 (registry `mirror`)
+  Downloaded serde v1.0.229 (registry `mirror`)
+  Downloaded memchr v2.8.3 (registry `mirror`)
+  Downloaded derive_more-impl v2.1.1 (registry `mirror`)
+  Downloaded raw-cpuid v10.7.0 (registry `mirror`)
+  Downloaded syscalls v0.8.1 (registry `mirror`)
+  Downloaded heapless v0.9.3 (registry `mirror`)
+  Downloaded hashbrown v0.16.1 (registry `mirror`)
+  Downloaded futures-util v0.3.34 (registry `mirror`)
+  Downloaded x86 v0.52.0 (registry `mirror`)
+  Downloaded rust_decimal v1.43.0 (registry `mirror`)
+  Downloaded portable-atomic v1.15.0 (registry `mirror`)
+  Downloaded chrono v0.4.45 (registry `mirror`)
+  Downloaded syn v2.0.119 (registry `mirror`)
+  Downloaded syn v3.0.7 (registry `mirror`)
+  Downloaded libc v0.2.190 (registry `mirror`)
+  Downloaded linux-raw-sys v0.12.1 (registry `mirror`)
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.26
+   Compiling thiserror v2.0.21
+   Compiling log v0.4.34
+   Compiling syn v3.0.7
+   Compiling syn v2.0.119
+   Compiling paste v1.0.15
+   Compiling thiserror-impl v2.0.21
+   Compiling bitflags v2.13.2
+   Compiling byteorder v1.5.0
+   Compiling unicode-segmentation v1.13.3
+   Compiling bit_field v0.10.3
+   Compiling heapless v0.9.3
+   Compiling rdif-def v0.4.1 (/mnt/d/rust/tgoskits/drivers/interface/rdif-def)
+   Compiling hash32 v0.3.1
+   Compiling async-trait v0.1.92
+   Compiling stable_deref_trait v1.2.1
+   Compiling as-any v0.3.2
+   Compiling cfg-if v1.0.5
+   Compiling bitflags v1.3.2
+   Compiling rustversion v1.0.23
+   Compiling rdif-base v0.9.1 (/mnt/d/rust/tgoskits/drivers/interface/rdif-base)
+   Compiling raw-cpuid v10.7.0
+   Compiling x86 v0.52.0
+   Compiling const_fn v0.4.12
+   Compiling convert_case v0.10.0
+   Compiling ax-crate-interface v0.5.8 (/mnt/d/rust/tgoskits/components/crate_interface)
+   Compiling unicode-xid v0.2.6
+   Compiling derive_more-impl v2.1.1
+   Compiling convert_case v0.8.0
+   Compiling ax-lazyinit v0.5.1 (/mnt/d/rust/tgoskits/components/ax-lazyinit)
+   Compiling semver v1.0.28
+   Compiling volatile v0.4.6
+   Compiling x86_64 v0.15.5
+   Compiling trait-ffi-macros v0.4.0 (/mnt/d/rust/tgoskits/components/trait-ffi/trait-ffi-macros)
+   Compiling derive_more v2.1.1
+   Compiling ax-sync v0.6.0 (/mnt/d/rust/tgoskits/os/arceos/modules/axsync)
+   Compiling scopeguard v1.2.0
+   Compiling num-align v0.1.0
+   Compiling once_cell v1.21.4
+   Compiling enum_dispatch v0.3.13
+   Compiling trait-ffi v0.3.1 (/mnt/d/rust/tgoskits/components/trait-ffi/trait-ffi)
+   Compiling lock_api v0.4.14
+   Compiling pci_types v0.10.1
+   Compiling irq-framework v0.5.0 (/mnt/d/rust/tgoskits/components/irq-framework)
+   Compiling ax-memory-addr v0.7.1 (/mnt/d/rust/tgoskits/memory/memory_addr)
+   Compiling ax-cpu v0.10.3 (/mnt/d/rust/tgoskits/components/axcpu)
+   Compiling page-table-generic v0.9.1 (/mnt/d/rust/tgoskits/memory/page-table-generic)
+   Compiling fdt-raw v0.3.0
+   Compiling tock-registers v0.10.1
+   Compiling fdt-edit v0.2.3
+   Compiling spinning_top v0.3.0
+   Compiling cpu-local v0.4.3 (/mnt/d/rust/tgoskits/components/cpu-local)
+   Compiling autocfg v1.5.1
+   Compiling num-traits v0.2.19
+   Compiling acpi v6.1.1
+   Compiling rdif-msi v0.3.1 (/mnt/d/rust/tgoskits/drivers/interface/rdif-msi)
+   Compiling rdif-pcie v0.3.1 (/mnt/d/rust/tgoskits/drivers/interface/rdif-pcie)
+   Compiling mmio-api v0.3.1 (/mnt/d/rust/tgoskits/memory/mmio-api)
+   Compiling ax-percpu v0.4.24 (/mnt/d/rust/tgoskits/components/percpu/percpu)
+   Compiling serde_core v1.0.229
+   Compiling pcie v0.7.1 (/mnt/d/rust/tgoskits/drivers/pci/pcie)
+   Compiling rdif-pinctrl v0.2.1 (/mnt/d/rust/tgoskits/drivers/interface/rdif-pinctrl)
+   Compiling rdif-intc v0.16.1 (/mnt/d/rust/tgoskits/drivers/interface/rdif-intc)
+   Compiling rdif-iommu v0.1.0 (/mnt/d/rust/tgoskits/drivers/interface/rdif-iommu)
+   Compiling rdif-clk v0.5.7 (/mnt/d/rust/tgoskits/drivers/interface/rdif-clk)
+   Compiling rdif-power v0.9.1 (/mnt/d/rust/tgoskits/drivers/interface/rdif-power)
+   Compiling rdif-reset v0.2.1 (/mnt/d/rust/tgoskits/drivers/interface/rdif-reset)
+   Compiling ax-percpu-macros v0.4.12 (/mnt/d/rust/tgoskits/components/percpu/percpu_macros)
+   Compiling rdrive-macros v0.4.3 (/mnt/d/rust/tgoskits/drivers/rdrive-macros)
+   Compiling strsim v0.11.1
+   Compiling libc v0.2.190
+   Compiling prettyplease v0.3.0
+   Compiling serde v1.0.229
+   Compiling ident_case v1.0.1
+   Compiling darling_core v0.23.0
+   Compiling rdrive v0.25.0 (/mnt/d/rust/tgoskits/drivers/rdrive)
+   Compiling serde_derive v1.0.229
+   Compiling mbarrier v0.1.3
+   Compiling rust_decimal v1.43.0
+   Compiling heck v0.5.0
+   Compiling strum_macros v0.27.2
+   Compiling dma-api v0.10.2 (/mnt/d/rust/tgoskits/memory/dma-api)
+   Compiling darling_macro v0.23.0
+   Compiling rdif-serial v0.10.1 (/mnt/d/rust/tgoskits/drivers/interface/rdif-serial)
+   Compiling ptr_meta_derive v0.3.2
+   Compiling ax-plat-macros v0.3.10 (/mnt/d/rust/tgoskits/platforms/ax-plat-macros)
+   Compiling arrayvec v0.7.8
+   Compiling ax-alloc v0.9.2 (/mnt/d/rust/tgoskits/memory/ax-alloc)
+   Compiling uguid v2.2.1
+   Compiling const-str v1.1.0
+   Compiling const-default v1.0.0
+   Compiling anyhow v1.0.104
+   Compiling rlsf v0.2.3
+   Compiling ax-plat v0.15.0 (/mnt/d/rust/tgoskits/platforms/ax-plat)
+   Compiling uefi-raw v0.14.0
+   Compiling ptr_meta v0.3.2
+   Compiling some-serial v0.7.8 (/mnt/d/rust/tgoskits/drivers/serial/some-serial)
+   Compiling someboot v0.7.2 (/mnt/d/rust/tgoskits/platforms/someboot)
+   Compiling darling v0.23.0
+   Compiling ax-config v0.1.0 (/mnt/d/rust/tgoskits/components/ax-config)
+   Compiling strum v0.27.2
+   Compiling buddy-slab-allocator v0.6.1 (/mnt/d/rust/tgoskits/memory/buddy-slab-allocator)
+   Compiling ranges-ext v0.6.4 (/mnt/d/rust/tgoskits/memory/ranges-ext)
+   Compiling ucs2 v0.3.3
+   Compiling uefi-macros v0.19.0
+   Compiling utf8-width v0.1.9
+   Compiling bit v0.1.1
+   Compiling pin-project-lite v0.2.17
+   Compiling x2apic v0.5.1
+   Compiling byte-unit v5.2.6
+   Compiling uefi v0.37.0
+   Compiling kernutil v0.3.1 (/mnt/d/rust/tgoskits/components/kernutil)
+   Compiling somehal-macros v0.1.7 (/mnt/d/rust/tgoskits/platforms/somehal-macros)
+   Compiling ax-driver v0.18.1 (/mnt/d/rust/tgoskits/drivers/ax-driver)
+   Compiling somehal v0.11.3 (/mnt/d/rust/tgoskits/platforms/somehal)
+   Compiling crossbeam-utils v0.8.23
+   Compiling futures-core v0.3.34
+   Compiling axklib v0.9.1 (/mnt/d/rust/tgoskits/components/axklib)
+   Compiling x86-apic-driver v0.2.0 (/mnt/d/rust/tgoskits/drivers/intc/x86-apic-driver)
+   Compiling futures-sink v0.3.34
+   Compiling zerocopy v0.8.62
+   Compiling axplat-dyn v0.10.4 (/mnt/d/rust/tgoskits/platforms/axplat-dyn)
+   Compiling ax-hal v0.8.4 (/mnt/d/rust/tgoskits/os/arceos/modules/axhal)
+   Compiling linux-raw-sys v0.12.1
+   Compiling ax-linked-list-r4l v0.5.7 (/mnt/d/rust/tgoskits/components/linked_list_r4l)
+   Compiling slab v0.4.12
+   Compiling futures-task v0.3.34
+   Compiling ax-sched v0.5.11 (/mnt/d/rust/tgoskits/components/axsched)
+   Compiling futures-util v0.3.34
+   Compiling axpoll v0.7.0 (/mnt/d/rust/tgoskits/components/axpoll)
+   Compiling futures-channel v0.3.34
+   Compiling event-listener v5.4.2
+   Compiling ax-runtime v0.13.5 (/mnt/d/rust/tgoskits/os/arceos/modules/axruntime)
+   Compiling axbacktrace v0.4.12 (/mnt/d/rust/tgoskits/components/axbacktrace)
+   Compiling ax-ctor-bare-macros v0.4.10 (/mnt/d/rust/tgoskits/components/ctor_bare/ctor_bare_macros)
+   Compiling smoltcp v0.13.1 (https://github.com/MF-B/smoltcp.git?rev=d02258d63bfc2a13da22d2bc3a6bc0d8de19ffb0#d02258d6)
+   Compiling axpanic v0.1.1 (/mnt/d/rust/tgoskits/components/axpanic)
+   Compiling futures-io v0.3.34
+   Compiling fdt-parser v0.4.19
+   Compiling syscalls v0.8.1
+   Compiling zeroize v1.9.1
+   Compiling rdif-eth v0.6.0 (/mnt/d/rust/tgoskits/drivers/interface/rdif-eth)
+   Compiling ppv-lite86 v0.2.21
+   Compiling futures v0.3.34
+   Compiling ax-log v0.6.1 (/mnt/d/rust/tgoskits/os/arceos/modules/axlog)
+   Compiling ax-ctor-bare v0.4.10 (/mnt/d/rust/tgoskits/components/ctor_bare/ctor_bare)
+   Compiling event-listener-strategy v0.5.4
+   Compiling axpoll-set v0.1.1 (/mnt/d/rust/tgoskits/components/axpoll-set)
+   Compiling ax-task v0.8.4 (/mnt/d/rust/tgoskits/components/ax-task)
+   Compiling concurrent-queue v2.5.0
+   Compiling chrono v0.4.45
+   Compiling rdif-cpufreq v0.1.0 (/mnt/d/rust/tgoskits/drivers/interface/rdif-cpufreq)
+   Compiling rand_core v0.6.4
+   Compiling managed v0.8.0
+   Compiling allocator-api2 v0.2.21
+   Compiling memchr v2.8.3
+   Compiling indoc v2.0.8
+   Compiling equivalent v1.0.2
+   Compiling foldhash v0.2.0
+   Compiling hashbrown v0.16.1
+   Compiling ax-io v0.7.2 (/mnt/d/rust/tgoskits/components/axio)
+   Compiling rand_chacha v0.3.1
+   Compiling async-channel v2.5.0
+   Compiling rd-net v0.3.3 (/mnt/d/rust/tgoskits/drivers/net/rd-net)
+   Compiling ringbuf v0.4.8
+   Compiling ax-net v0.13.6 (/mnt/d/rust/tgoskits/net/ax-net)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1m 09s
+     Running unittests src/lib.rs (/home/zmyansjtu/tgoskits-target/debug/build/ax-net/b6e56fc6dbdd58ef/out/ax_net-b6e56fc6dbdd58ef)
+
+running 169 tests
+test addr::tests::ephemeral_port_check_runs_without_allocator_lock ... ok
+test addr::tests::netmask_and_ephemeral_port_boundaries_hold ... ok
+test addr::tests::wildcard_addresses_conflict_with_specific_listeners ... ok
+test device::ethernet::ethernet_counter_tests::arp_reply_retries_on_tx_completion_poll_without_new_rx ... ok
+test device::ethernet::ethernet_counter_tests::arp_reply_rx_is_counted_in_drain_deferred_rx ... ok
+test device::ethernet::ethernet_counter_tests::arp_reply_survives_tx_backpressure_and_precedes_bulk_ip ... ok
+test device::ethernet::ethernet_counter_tests::arp_reply_tx_is_counted_in_drain_deferred_tx ... ok
+test device::ethernet::ethernet_counter_tests::arp_request_backpressure_is_returned_to_the_router ... ok
+test device::ethernet::ethernet_counter_tests::arp_request_rx_is_counted_in_drain_deferred_rx ... ok
+test device::ethernet::ethernet_counter_tests::arp_request_tx_is_counted_in_drain_deferred_tx ... ok
+test device::ethernet::ethernet_counter_tests::combined_arp_ip_recv_drain_cycle ... ok
+test device::ethernet::ethernet_counter_tests::compatibility_send_counts_transient_backpressure_as_a_drop ... ok
+test device::ethernet::ethernet_counter_tests::consecutive_arp_frames_accumulate_in_drain_deferred_rx ... ok
+test device::ethernet::ethernet_counter_tests::ethernet_preserves_raw_udp_checksum_without_requesting_offload ... ok
+test device::ethernet::ethernet_counter_tests::malformed_arp_payload_counts_rx_errors ... ok
+test device::ethernet::ethernet_counter_tests::malformed_ethernet_frame_counts_rx_errors ... ok
+test device::ethernet::ethernet_counter_tests::multicast_egress_uses_the_ip_version_specific_destination_mac ... ok
+test device::ethernet::ethernet_counter_tests::pending_arp_replies_are_bounded_and_cancelled_on_address_change ... ok
+test device::ethernet::ethernet_counter_tests::pending_packet_survives_arp_resolution_tx_backpressure ... ok
+test device::ethernet::ethernet_counter_tests::pending_raw_tcp_packet_preserves_checksum_after_arp_resolution ... ok
+test device::ethernet::ethernet_counter_tests::send_to_wire_len_respects_eth_zlen_padding ... ok
+test device::ethernet::ethernet_counter_tests::pending_buffer_full_counts_tx_drops ... ok
+test device::ethernet::ethernet_counter_tests::set_ipv4_addr_preserves_undrained_frame_lens ... ok
+test device::ethernet::ethernet_counter_tests::unknown_ethertype_frame_is_counted_in_drain_deferred_rx ... ok
+test device::tun::tests::a_tap_frame_dropped_at_a_full_queue_is_not_counted_as_sent ... ok
+test device::tun::tests::attach_state_follows_tun_attach ... ok
+test device::tun::tests::oversized_writes_are_dropped ... ok
+test device::tun::tests::queues_drop_at_capacity ... ok
+test device::tun::tests::routed_frames_respect_the_mtu ... ok
+test device::tun::tests::undelivered_packets_stay_queued ... ok
+test device::ethernet::ethernet_counter_tests::unreachable_peer_releases_pending_slots_so_a_later_neighbour_can_queue ... ok
+test general::tests::ip_tos_storage_masks_user_controlled_ecn_bits ... ok
+test general::tests::receive_qos_metadata_toggles_are_independent ... ok
+test general::tests::reuse_address_and_reuse_port_are_independent_flags ... ok
+test general::tests::socket_priority_matches_unprivileged_linux_range ... ok
+test ip_tos::tests::apply_ip_tos_updates_ipv4_header_and_checksum ... ok
+test ip_tos::tests::apply_ip_tos_updates_ipv6_traffic_class ... ok
+test ip_tos::tests::exact_policy_takes_precedence_over_listener_policy ... ok
+test ip_tos::tests::policy_activity_tracks_nonzero_entries ... ok
+test listen_table::tests::allows_same_port_on_distinct_specific_addresses ... ok
+test listen_table::tests::plain_listener_rejects_reuseport_join ... ok
+test listen_table::tests::reuseport_group_shares_a_listen_endpoint ... ok
+test listen_table::tests::wildcard_listener_conflicts_with_specific_addresses ... ok
+test poll_runtime::tests::a_check_reaching_both_budget_limits_reports_both ... ok
+test poll_runtime::tests::completion_order_survives_generation_wrap ... ok
+test poll_runtime::tests::expensive_protocol_work_yields_at_the_time_budget ... ok
+test poll_runtime::tests::immediate_protocol_work_yields_within_a_bounded_number_of_polls ... ok
+test poll_runtime::tests::request_racing_completion_forces_another_cycle ... ok
+test poll_runtime::tests::stopping_executor_remains_runnable_after_a_poll_cycle_finishes ... ok
+test poll_runtime::tests::synchronous_flush_never_takes_protocol_ownership ... ok
+test queue_runtime::executor::queue_tests::a_link_down_during_rx_refill_fails_the_round_instead_of_reporting_backpressure ... ok
+test queue_runtime::executor::queue_tests::a_permanent_refusal_is_reported_as_neither_a_submit_nor_backpressure ... ok
+test queue_runtime::executor::queue_tests::absent_wifi_control_stops_surviving_device_group ... ok
+test queue_runtime::executor::queue_tests::missing_device_startup_is_cancelled_without_publishing_queues ... ok
+test queue_runtime::executor::queue_tests::queue_poll_outcome_is_unchanged_by_the_observation_port ... ok
+test queue_runtime::executor::queue_tests::queue_poll_reports_a_blocked_round ... ok
+test queue_runtime::executor::queue_tests::queue_poll_reports_exactly_once_per_round_with_its_identity_and_budget ... ok
+test queue_runtime::executor::queue_tests::queue_poll_reports_the_work_done_before_a_failed_round ... ok
+test queue_runtime::executor::queue_tests::queue_rearm_reports_every_non_idle_outcome ... ok
+test queue_runtime::executor::queue_tests::rx_allocation_failure_recovers_without_disabling_tx ... ok
+test queue_runtime::executor::queue_tests::rx_publish_reports_a_frame_retained_by_a_blocked_round ... ok
+test queue_runtime::executor::queue_tests::rx_publish_reports_frames_handed_to_the_protocol_side ... ok
+test queue_runtime::executor::queue_tests::rx_refill_backpressure_reports_the_retry_and_keeps_the_replacement ... ok
+test queue_runtime::executor::queue_tests::rx_refill_retry_drains_completions_and_preserves_tx_flush ... ok
+test queue_runtime::executor::queue_tests::startup_pruning_releases_absent_queues_and_remaps_wifi_slots ... ok
+test queue_runtime::executor::queue_tests::terminal_shutdown_reports_dma_failure_and_retains_device_backing ... ok
+test queue_runtime::executor::queue_tests::tx_backpressure_allows_rx_delivery_before_tx_resumes ... ok
+test queue_runtime::executor::queue_tests::tx_submit_reports_accepted_frames_and_backpressure_reports_refusals ... ok
+test queue_runtime::executor::queue_tests::wifi_device_pruning_requires_shutdown_and_preserves_unrelated_groups ... ok
+test queue_runtime::executor::tests::idle_executor_waits_only_for_notification_without_a_deadline ... ok
+test queue_runtime::executor::tests::retry_deadline_waits_for_exact_remaining_duration ... ok
+test queue_runtime::executor::wifi::tests::owner_poll_wakes_control_progress_without_another_irq ... ok
+test queue_runtime::tests::absent_irq_sync_failure_rejects_publication_and_releases_other_registrations ... ok
+test queue_runtime::tests::absent_ports_preserve_discovery_order_for_interface_configuration ... ok
+test queue_runtime::tests::absent_startup_group_is_not_published_as_a_protocol_port ... ok
+test queue_runtime::tests::absent_startup_group_synchronizes_only_its_irq_registration ... ok
+test queue_runtime::tests::affinity_domains_merge_transitively_through_shared_sources ... ok
+test queue_runtime::tests::detached_rx_releases_ring_backpressure_before_recycling_dma ... ok
+test queue_runtime::tests::device_qdisc_limits_and_backlogs_are_isolated ... ok
+test queue_runtime::tests::direct_rx_consumes_dma_backing_before_recycling_the_token ... ok
+test queue_runtime::tests::direct_tx_fills_dma_and_preserves_submission_options ... ok
+test queue_runtime::tests::disabled_group_cannot_be_resurrected_by_any_completion_order ... ok
+test queue_runtime::tests::driver_backing_requires_both_irq_and_dma_shutdown_proofs ... ok
+test queue_runtime::tests::failed_initialization_unwinds_irq_leases_in_reverse_order ... ok
+test queue_runtime::tests::fifo_backlog_is_lazy_bounded_ordered_and_flushes_after_token_return ... ok
+test queue_runtime::tests::fifo_direct_fill_and_backlog_preserve_submit_options ... ok
+test queue_runtime::tests::filter_request_reaches_the_control_published_after_an_intermediate_prune ... ok
+test queue_runtime::tests::hardware_retry_rearms_instead_of_immediately_rescheduling ... ok
+test queue_runtime::tests::independent_sources_can_use_different_cpus ... ok
+test queue_runtime::tests::missed_event_survives_poll_completion ... ok
+test queue_runtime::tests::noqueue_never_retains_or_allocates_when_device_is_busy ... ok
+test queue_runtime::tests::open_startup_transaction_does_not_consume_secure_entropy ... ok
+test queue_runtime::tests::oversized_rx_frame_recycles_token_and_next_frame_remains_receivable ... ok
+test queue_runtime::tests::protocol_owner_stays_on_the_boot_cpu_until_secondary_cpus_are_online ... ok
+test queue_runtime::tests::protocol_owner_uses_the_least_loaded_cpu ... ok
+test queue_runtime::tests::queue_budget_only_reports_a_nonzero_exact_exhaustion ... ok
+test queue_runtime::tests::queue_snapshots_pair_group_identity_with_its_published_interface ... ok
+test queue_runtime::tests::rearm_window_is_linearizable_in_both_event_orders ... ok
+test queue_runtime::tests::rx_drop_total_keeps_counting_after_the_device_layer_drains_the_increment ... ok
+test queue_runtime::tests::secure_startup_transaction_receives_runtime_owned_entropy ... ok
+test queue_runtime::tests::shared_irq_groups_are_assigned_to_the_same_cpu ... ok
+test queue_runtime::tests::spsc_ring_drops_each_move_only_token_exactly_once ... ok
+test queue_runtime::tests::spsc_ring_is_bounded_and_preserves_move_order ... ok
+test queue_runtime::tests::startup_failure_waits_for_an_explicit_cleanup_command ... ok
+test queue_runtime::tests::unconfirmed_dma_shutdown_quarantines_hardware_visible_backing ... ok
+test queue_runtime::tests::unsupported_filter_control_is_reported_without_touching_other_devices ... ok
+test queue_runtime::tests::unsynchronized_irq_quarantines_runtime_side_control_ownership ... ok
+test queue_runtime::tests::unsynchronized_irq_registration_is_quarantined ... ok
+test queue_runtime::tests::zero_cpu_topology_quarantines_prepared_device_ownership ... ok
+test readiness_version_tests::only_a_drained_receive_starts_the_next_readiness_edge ... ok
+test readiness_version_tests::readiness_wake_publishes_a_new_generation ... ok
+test router::l2_counter_tests::count_rx_accumulates_bytes_and_packets ... ok
+test router::l2_counter_tests::count_tx_accumulates_bytes_and_packets ... ok
+test router::l2_counter_tests::protocol_executor_three_path_combined_drain ... ok
+test router::l2_counter_tests::recv_returns_frame_len_rx_counts_it ... ok
+test router::l2_counter_tests::recv_returns_zero_no_rx_counted ... ok
+test router::l2_counter_tests::send_returns_frame_len_tx_counts_l2_not_ip_payload ... ok
+test router::l2_counter_tests::send_returns_zero_no_tx_counted ... ok
+test router::l2_counter_tests::stats_reflects_current_counters_after_counting ... ok
+test router::ipv4_fragment_tests::ordinary_udp_crosses_ethernet_with_fragments_backpressure_and_multicast_echo ... ok
+test router::tests::default_routes_only_reports_zero_prefix_ipv4_rules ... ok
+test router::tests::drained_tx_queue_reuses_packet_storage ... ok
+test router::tests::fanout_retries_only_blocked_ports_without_repeating_accepted_packets ... ok
+test router::tests::loopback_preserves_raw_udp_checksum ... ok
+test router::tests::no_route_does_not_count_interface_tx_dropped ... ok
+test router::tests::receive_token_survives_backpressure_and_payload_wrap ... ok
+test router::tests::route_lookup_keeps_stable_order_for_equal_metric ... ok
+test router::tests::route_lookup_skips_unusable_interface ... ok
+test router::tests::route_lookup_uses_longest_prefix ... ok
+test router::tests::route_lookup_uses_metric_for_same_prefix ... ok
+test router::tests::router_keeps_software_checksums_even_with_offload_capable_devices ... ok
+test router::tests::snoop_tcp_packet_drops_truncated_ip_and_tcp_headers ... ok
+test router::tests::stack_tcp_and_udp_emit_complete_software_checksums ... ok
+test router::tests::transient_tx_backpressure_keeps_the_router_packet_queued ... ok
+test router::tests::transmit_token_survives_backpressure_and_payload_wrap ... ok
+test rx_meta::tests::ipv4_tos_round_trips_through_packet_meta ... ok
+test rx_meta::tests::ipv6_traffic_class_round_trips_through_packet_meta ... ok
+test rx_meta::tests::unrelated_or_malformed_metadata_is_ignored ... ok
+test service::tests::dhcp_configured_is_true_once_any_interface_has_address ... ok
+test service::tests::dhcp_retry_deadline_drives_protocol_executor_until_bound ... ok
+test service::tests::interface_address_table_handles_loopback_and_two_ethernet_addresses ... ok
+test state::tests::state_encoding_rejects_unknown_values ... ok
+test state::tests::transition_commits_success_and_rolls_back_errors ... ok
+test tcp::tests::consuming_receive_window_publishes_progress_after_an_early_poll ... ok
+test tcp::tests::half_shutdown_keeps_connected_public_state ... ok
+test unix::dgram::tests::datagram_connect_does_not_lock_a_mutex_with_preemption_disabled ... ok
+test unix::dgram::tests::datagram_peer_close_is_not_readable_eof ... ok
+test unix::dgram::tests::peer_channel_is_closed_before_reader_is_notified ... ok
+test unix::dgram::tests::seqpacket_close_wakes_terminal_only_waiters ... ok
+test unix::stream::tests::recv_wakes_only_the_peer_writer ... ok
+test unix::stream::tests::send_wakes_only_the_peer_reader ... ok
+test unix::stream::tests::write_shutdown_and_drop_wake_the_peer ... ok
+test uplink::tests::binding_matches_the_stable_interface_id ... ok
+test uplink::tests::busy_producer_gate_rejects_repeatedly_without_clearing_the_holder ... ok
+test uplink::tests::concurrent_drain_is_rejected_without_touching_the_ring ... ok
+test uplink::tests::drain_budget_bounds_one_pass_and_keeps_the_rest_queued ... ok
+test uplink::tests::egress_ring_is_bounded_and_rejects_when_full ... ok
+test uplink::tests::egress_ring_preserves_fifo_order_across_slot_reuse ... ok
+test uplink::tests::ingress_dispatch_and_guest_egress ... ok
+test uplink::tests::panicking_transmit_releases_the_consumer_gate ... ok
+test uplink::tests::rejected_transmit_keeps_the_oldest_frame ... ok
+test uplink::tests::transmit_callback_may_reenter_submit ... ok
+test wifi_entropy_tests::driver_io_failures_do_not_become_bad_user_addresses ... ok
+test wifi_entropy_tests::missing_driver_device_maps_to_no_such_device ... ok
+test wifi_entropy_tests::one_seed_produces_unique_entropy_for_each_connection ... ok
+test wifi_entropy_tests::wifi_capability_preserves_the_driver_registered_interface_name ... ok
+test wrapper::tests::udp_reuseport_requires_an_exact_reuseport_group ... ok
+test wrapper::tests::wildcard_and_identical_udp_bindings_conflict ... ok
+test router::tcp_frame_tests::frame_loopback_reopens_window_without_a_one_second_tail ... ok
+
+test result: ok. 169 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.99s
+

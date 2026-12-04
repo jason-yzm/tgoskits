@@ -1,0 +1,8 @@
+warning: `/home/zmyansjtu/.cargo/config` is deprecated in favor of `config.toml`
+  |
+  = help: if you need to support cargo 1.38 or earlier, you can symlink `config` to `config.toml`
+warning: `/home/zmyansjtu/.cargo/config` is deprecated in favor of `config.toml`
+  |
+  = help: if you need to support cargo 1.38 or earlier, you can symlink `config` to `config.toml`
+    Checking ax-net v0.13.6 (/mnt/d/rust/tgoskits/net/ax-net)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 7.48s

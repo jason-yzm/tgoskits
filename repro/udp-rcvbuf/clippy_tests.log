@@ -1,0 +1,33 @@
+warning: `/home/zmyansjtu/.cargo/config` is deprecated in favor of `config.toml`
+  |
+  = help: if you need to support cargo 1.38 or earlier, you can symlink `config` to `config.toml`
+warning: `/home/zmyansjtu/.cargo/config` is deprecated in favor of `config.toml`
+  |
+  = help: if you need to support cargo 1.38 or earlier, you can symlink `config` to `config.toml`
+    Checking ax-net v0.13.6 (/mnt/d/rust/tgoskits/net/ax-net)
+error: this `if` statement can be collapsed
+    --> net/ax-net/src/router.rs:2583:28
+     |
+2583 |                       } else if tcp.window_len() > 0 && self.reopened_at.is_none() {
+     |  ____________________________^
+2584 | |                         if let Some(zero) = self.zero_update {
+2585 | |                             assert_eq!(
+2586 | |                                 (tcp.seq_number(), tcp.ack_number()),
+...    |
+2592 | |                     }
+     | |_____________________^
+     |
+     = help: for further information visit https://clippy.rust-lang.org/main/index.html#collapsible_if
+     = note: `-D clippy::collapsible-if` implied by `-D warnings`
+     = help: to override `-D warnings` add `#[allow(clippy::collapsible_if)]`
+help: collapse nested if block
+     |
+2583 ~                     } else if tcp.window_len() > 0 && self.reopened_at.is_none()
+2584 ~                         && let Some(zero) = self.zero_update {
+2585 |                             assert_eq!(
+ ...
+2590 |                             self.reopened_at = Some(now);
+2591 ~                         }
+     |
+
+error: could not compile `ax-net` (lib test) due to 1 previous error

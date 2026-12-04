@@ -1,0 +1,37 @@
+kernel: linux
+release: 6.18.58.1-microsoft-standard-WSL2
+rmem_default: 212992
+
+== request -> readback ==
+request=        0 readback=     2304
+request=        1 readback=     2304
+request=     1024 readback=     2304
+request=     2048 readback=     4096
+request=     4096 readback=     8192
+request=     8192 readback=    16384
+request=    65536 readback=   131072
+request=   131072 readback=   262144
+request=   262144 readback=   524288
+request=  1048576 readback=  2097152
+request=  3145728 readback=  6291456
+request=  8388608 readback=  8388608
+
+== two independent sockets ==
+small request=8192 readback=16384
+big   request=131072 readback=262144
+after shrinking big socket: small=16384 big=16384
+
+== queued batch before reading ==
+request=8192 readback=16384 sent=600 received=12 bytes=6000 ordered=True
+request=131072 readback=262144 sent=600 received=204 bytes=102000 ordered=True
+
+== shrink from big to small after queueing ==
+queued_count: 204
+queued_bytes: 102000
+queued_ordered: True
+queued_exceeds_small: True
+refilled_count: 12
+refilled_bytes: 6000
+refilled_ordered: True
+refilled_exceeds_small: False
+sent=600 big_readback=262144 small_readback=16384

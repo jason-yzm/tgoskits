@@ -1,0 +1,13 @@
+warning: `/home/zmyansjtu/.cargo/config` is deprecated in favor of `config.toml`
+  |
+  = help: if you need to support cargo 1.38 or earlier, you can symlink `config` to `config.toml`
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 5.80s
+     Running unittests src/lib.rs (/home/zmyansjtu/tgoskits-target/debug/build/ax-net/b6e56fc6dbdd58ef/out/ax_net-b6e56fc6dbdd58ef)
+
+running 3 tests
+test udp::tests::udp_receive_buffer_readback_matches_linux_rule ... ok
+test udp::tests::udp_receive_buffer_limits_queued_payload_per_socket ... ok
+test udp::tests::udp_receive_buffer_shrink_preserves_admitted_datagrams ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 169 filtered out; finished in 0.02s
+
